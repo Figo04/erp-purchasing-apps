@@ -1,0 +1,135 @@
+🗓️ Roadmap ERP 3 Bulan - Flutter + Supabase
+
+MONTH 1: Foundation & Core Features 🏗️
+Week 1: Setup & Infrastructure (7 hari)
+
+ Setup Supabase project
+✅ Buat database schema (ERD yang sudah difix)
+ Setup RLS policies
+ Setup Flutter project structure
+ Install dependencies (supabase_flutter, riverpod, dll)
+ Setup Auth flow (Login, Register, Logout)
+ Setup routing (GoRouter)
+ Design UI/UX wireframe
+
+Week 2: User Management & Dashboard (7 hari)
+
+ User profile management
+ Role-based access control (Admin, Purchasing, Warehouse, Finance)
+ Dashboard layout
+ Navigation drawer/bottom nav
+ Basic statistics cards
+ Activity log
+
+Week 3: Purchase Requisition (PR) Module (7 hari)
+
+ PR List screen (with filter & search)
+ Create PR form
+ Add/Edit/Delete PR items
+ PR detail view
+ PR status management (draft, pending, approved, rejected)
+ PR approval flow
+ Real-time PR updates
+
+Week 4: Supplier Management (7 hari)
+
+ Supplier list
+ Add/Edit supplier
+ Supplier detail view
+ Supplier status (active/inactive)
+ Testing & bug fixing Week 1-4
+
+
+MONTH 2: Procurement & Inventory 📦
+Week 5: Purchase Order (PO) Module (7 hari)
+
+ PO list screen
+ Create PO from PR
+ Add/Edit PO items
+ PO detail view
+ Generate PO number automatically
+ Calculate total amount
+ PO status workflow (pending, approved, received, cancelled)
+
+Week 6: PO Approval & Receiving (7 hari)
+
+ PO approval flow
+ PO receiving screen
+ Mark PO as received
+ Print/Export PO to PDF
+ PO history tracking
+ Notifications for PO status changes
+
+Week 7: Inventory Management (7 hari)
+
+ Inventory list (with filter & search)
+ Stock in from PO
+ Stock out tracking
+ Inventory adjustment
+ Low stock alerts
+ Inventory status (available, reserved, damaged)
+ Location management
+
+Week 8: Asset Management (7 hari)
+
+ Asset list (consumable, loanable, saleable)
+ Add/Edit asset
+ Asset assignment to users
+ Asset loan/return flow
+ Asset status tracking
+ Asset history
+ Testing & bug fixing Week 5-8
+
+
+MONTH 3: Finance, Reports & Polish 💰
+Week 9: Payment Module (7 hari)
+
+ Payment list
+ Create payment from PO
+ Payment status (pending, paid, failed)
+ Payment methods (bank transfer, cash, e-wallet)
+ Payment history
+ Payment proof upload (Supabase Storage)
+ Payment reminders
+
+Week 10: Reports & Analytics (7 hari)
+
+ Dashboard analytics
+
+Total PRs, POs, Payments
+Spending by category
+Stock levels
+
+
+✅ PR Report (by date, status, requester)
+✅ PO Report (by supplier, date)
+✅ Inventory Report (stock level, movements)
+✅ Payment Report (by period)
+✅ Export to Excel/PDF
+
+Week 11: Offline Support & Sync (7 hari)
+
+✅ Setup Drift local database
+✅ Offline data caching
+✅ Sync manager implementation
+✅ Conflict resolution
+✅ Network status indicator
+✅ Queue for offline actions
+✅ Background sync
+
+Week 12: Testing, Polish & Deployment (7 hari)
+
+✅ Unit testing (critical functions)
+✅ Integration testing
+✅ UI/UX improvements
+✅ Performance optimization
+✅ Bug fixing
+✅ User acceptance testing (UAT)
+✅ Deployment to production
+
+Android: Google Play Console
+iOS: App Store Connect
+Desktop: Executable builds
+
+
+✅ User training & documentation
