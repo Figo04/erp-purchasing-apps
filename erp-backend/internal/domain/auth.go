@@ -9,6 +9,8 @@ type AuthUser struct {
 	PasswordHash string    `db:"encrypted_password"`
 }
 
+// niceee youuuu
+
 type AuthRepository interface {
 	CreateAuthUser(email, passwordHash string) (uuid.UUID, error)
 	GetAuthUserByEmail(email string) (*AuthUser, error)

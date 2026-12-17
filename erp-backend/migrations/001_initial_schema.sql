@@ -43,7 +43,7 @@
     ((SELECT id FROM master_category WHERE code = '2'), '2.6', 'Peralatan Perlengkapan Pabrik', 'Equipment pabrik', true),
     ((SELECT id FROM master_category WHERE code = '2'), '2.7', 'Kendaraan', 'Kendaraan operasional', true),
     ((SELECT id FROM master_category WHERE code = '2'), '2.8', 'Peralatan Kantor', 'Office equipment', true),
-    ((SELECT id FROM master_category WHERE code = '2'), '2.9', 'Inventaris Kantor', 'Office inventory', true)
+    ((SELECT id FROM master_category WHERE code = '2'), '3.1', 'Inventaris Kantor', 'Office inventory', true)
   ON CONFLICT (code) DO NOTHING;
 
   -- Insert Logistik sub-categories (3.x, 4.x)
